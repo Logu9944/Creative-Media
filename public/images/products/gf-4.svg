@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17213B"/>
+      <stop offset="100%" stop-color="#2C46A2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="710" cy="85" r="140" fill="#38BDF8" fill-opacity="0.12"/>
+  <circle cx="90" cy="520" r="160" fill="#FFFFFF" fill-opacity="0.06"/>
+  <rect x="315" y="155" width="145" height="175" rx="18" fill="#FFFFFF" fill-opacity="0.16" stroke="#38BDF8" stroke-width="4"/><path d="M460 185 h30 a25 25 0 0 1 0 95 h-30" fill="none" stroke="#38BDF8" stroke-width="8"/>
+  <rect x="44" y="42" width="180" height="32" rx="16" fill="#38BDF8"/>
+  <text x="134" y="63" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#17213B">PERSONALIZED GIFTS</text>
+  <text x="400" y="445" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">Personalized Mug Printing</text>
+  <text x="400" y="485" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#38BDF8">Gloss Ceramic • Starts at ₹150</text>
+  <text x="400" y="555" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" fill-opacity="0.65">CREATIVE SCREENS • YOUR DIGITAL PARTNER</text>
+</svg>
